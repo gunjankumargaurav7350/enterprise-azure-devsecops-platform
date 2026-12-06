@@ -25,6 +25,6 @@ variable "network_acl_subnet_ids" {
 }
 
 variable "tags" {
-  type        = map(string)
-  default     = {}
+  type    = map(string)
+  default = {}
 }

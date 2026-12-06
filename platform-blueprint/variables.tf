@@ -106,8 +106,8 @@ variable "virtual_networks" {
 
 variable "vnet_peerings" {
   type = map(object({
-    source_vnet_key          = string
-    target_vnet_key          = string
+    source_vnet_key              = string
+    target_vnet_key              = string
     allow_virtual_network_access = bool
     allow_forwarded_traffic      = bool
     allow_gateway_transit        = bool
@@ -136,7 +136,7 @@ variable "vnet_peerings" {
 
 variable "alert_action_recipients" {
   type = map(object({
-    short_name   = string
+    short_name = string
     email_alerts = list(object({
       name                    = string
       email_address           = string

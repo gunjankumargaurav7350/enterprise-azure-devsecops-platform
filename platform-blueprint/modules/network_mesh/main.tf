@@ -28,12 +28,12 @@ locals {
 resource "azurerm_subnet" "subnets" {
   for_each = local.subnets_flattened
 
-  name                                          = each.value.subnet_name
-  resource_group_name                           = each.value.resource_group_name
-  virtual_network_name                          = azurerm_virtual_network.vnets[each.value.vnet_name].name
-  address_prefixes                              = each.value.address_prefixes
-  private_endpoint_network_policies_enabled     = each.value.private_endpoint_network_policies_enabled
-  service_endpoints                             = each.value.service_endpoints
+  name                                      = each.value.subnet_name
+  resource_group_name                       = each.value.resource_group_name
+  virtual_network_name                      = azurerm_virtual_network.vnets[each.value.vnet_name].name
+  address_prefixes                          = each.value.address_prefixes
+  private_endpoint_network_policies_enabled = each.value.private_endpoint_network_policies_enabled
+  service_endpoints                         = each.value.service_endpoints
 }
 
 resource "azurerm_virtual_network_peering" "peerings" {

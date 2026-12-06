@@ -27,6 +27,6 @@ variable "alert_action_recipients" {
 }
 
 variable "tags" {
-  type        = map(string)
-  default     = {}
+  type    = map(string)
+  default = {}
 }
